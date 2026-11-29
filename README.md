@@ -7,9 +7,9 @@
 
 ## Quick install (script)
 
-`install-cavalry.sh` automates steps 0–5 and offers step 7. Run it from a terminal in your desktop session, **without `sudo`**. Choose one way to get and run it.
+`install-cavalry.sh` automates steps 0–5 and offers step 7. Run it from a terminal in your desktop session, **without `sudo`**.
 
-### Option A: download with curl and run
+### Download with curl and run
 
 Copy and paste this into your terminal:
 
@@ -22,15 +22,6 @@ curl -fL -o install-cavalry.sh https://gist.githubusercontent.com/dezuhan/a6e50a
 This saves the script in your current folder (replacing any file with the same name), makes it executable, and runs it. It only runs if the download succeeds. If `curl` is missing, install it first (for example, `sudo apt install curl`).
 
 > Don't use `curl ... | bash`. The script asks questions, and piping it into `bash` takes over the keyboard input it needs.
-
-### Option B: run a script you already downloaded
-
-Open a terminal in the folder that contains `install-cavalry.sh`, then run:
-
-```bash
-chmod +x install-cavalry.sh
-./install-cavalry.sh
-```
 
 ### What the script does
 
