@@ -1,4 +1,4 @@
-<img width="1920" height="1080" alt="624708258-57c90df2-c933-49cf-9f70-70b88a37416d" src="https://gist.github.com/user-attachments/assets/acf47363-6bad-4e74-8e38-d0fd49af7c33" />
+<img width="1920" height="1080" alt="624708258-57c90df2-c933-49cf-9f70-70b88a37416d" src="https://github.com/user-attachments/assets/bd095546-076b-4a05-b3ad-bff32a3b1eab" />
 
 
 # Cavalry on Linux Summary from Several Resources (via Wine) — Based on my Elementary OS Distribution
@@ -176,7 +176,7 @@ If Cavalry doesn't show in your application menu, install the Pins app from Flat
 
 | Install Pins app | Disable Invisible Toggle |
 | --- | --- |
-| <img width="100%" height="auto" alt="624710203-eae5e3e3-1029-4cb1-bab0-ee5756a37b08" src="https://gist.github.com/user-attachments/assets/53eadafc-b398-40de-9112-8f3416efcd82" /> | <img width="100%" height="auto" alt="624710299-e60811cc-e27a-44c9-b7bd-7f72fd38b0cb" src="https://gist.github.com/user-attachments/assets/8fb37e5a-92c7-4564-a90b-7ffbf74c3940" /> |
+| <img width="1270" height="950" alt="624710203-eae5e3e3-1029-4cb1-bab0-ee5756a37b08" src="https://github.com/user-attachments/assets/6e8162e7-10c4-4ead-a82e-261211cd2a0a" /> | <img width="850" height="610" alt="624710299-e60811cc-e27a-44c9-b7bd-7f72fd38b0cb" src="https://github.com/user-attachments/assets/ef2f2145-c557-4a42-9bd7-e1be49e80041" /> |
 
 Then update again or sign out of your session:
 
